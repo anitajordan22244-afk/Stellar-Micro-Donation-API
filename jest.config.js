@@ -67,6 +67,18 @@ module.exports = {
       lines: 90,
       statements: 90,
     },
+    './src/middleware/rbac.js': {
+      branches: 90,
+      functions: 90,
+      lines: 90,
+      statements: 90,
+    },
+    './src/utils/money.js': {
+      branches: 90,
+      functions: 90,
+      lines: 90,
+      statements: 90,
+    },
     global: {
       branches: 80,
       functions: 80,

@@ -28,6 +28,8 @@ Per-path thresholds (each path must individually meet these values):
 | `src/middleware/auth.js` | 90% | 90% | 90% | 90% |
 | `src/services/DonationService.js` | 90% | 90% | 90% | 90% |
 | `src/services/StellarService.js` | 90% | 90% | 90% | 90% |
+| `src/middleware/rbac.js` | 90% | 90% | 90% | 90% |
+| `src/utils/money.js` | 90% | 90% | 90% | 90% |
 | `src/utils/money.js` | 90% | 90% | 90% | 90% |
 | `src/utils/feeCalculator.js` | 90% | 90% | 90% | 90% |
 
