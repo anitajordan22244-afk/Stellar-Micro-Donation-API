@@ -49,6 +49,24 @@ module.exports = {
       lines: 90,
       statements: 90,
     },
+    './src/middleware/auth.js': {
+      branches: 90,
+      functions: 90,
+      lines: 90,
+      statements: 90,
+    },
+    './src/services/DonationService.js': {
+      branches: 90,
+      functions: 90,
+      lines: 90,
+      statements: 90,
+    },
+    './src/services/StellarService.js': {
+      branches: 90,
+      functions: 90,
+      lines: 90,
+      statements: 90,
+    },
     global: {
       branches: 80,
       functions: 80,
